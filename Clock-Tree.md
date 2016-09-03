@@ -10,3 +10,4 @@ clk_600  - 600 kHz Clock
 
 slow_clk - 50 kHz Clock
 
+## Clock Domains
