@@ -10,4 +10,7 @@ clk_600  - 600 kHz Clock
 
 slow_clk - 50 kHz Clock
 
+## Rogue Clocks
+tck - 10 MHz from CPU
+
 ## Clock Domains
