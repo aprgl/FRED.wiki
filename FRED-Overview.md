@@ -12,10 +12,10 @@
   * leds_out
 
 # IP Blocks
-## Altera PLL
+## pll - Altera PLL
 A [Phase Locked Loop](https://en.wikipedia.org/wiki/Phase-locked_loop) that takes in the master clock and generates two sub clocks, a 40 MHz Clock and a 600 kHz Clock. See FRED Clock Tree (ToDo).
 
-## Altera Virtual JTAG
+## virtual_jtag - Altera Virtual JTAG
 The Altera Virtual JTAG port is used to communicate with registers inside the FRED block. This is more of a backdoor that's being used on the Development kit. The FRED PCB will still have this interface as a debugging backdoor but register interface will be ported to a higher speed FX2 solution - [Chris Mc's](https://github.com/makestuff) awesome [FPGA Link](https://github.com/makestuff/libfpgalink). See FRED Register Map (ToDo).
 
 ## dr_proc - Data from FPGA to CPU
